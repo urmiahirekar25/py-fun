@@ -5,5 +5,6 @@
 from .main import main
 from .calculator import Calculator
 from .collections import Collection
+from .expressions import Expressions
 
-__all__ = ["main", "Calculator", "Collection"]
+__all__ = ["main", "Calculator", "Collection", "Expressions"]
